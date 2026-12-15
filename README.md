@@ -4,6 +4,10 @@
 
 ---
 
+## 在线使用
+
+- **GitHub Pages**：https://frankychan0529.github.io/STA4003-Final-FKU/
+
 ## 一、快速开始
 
 ### 方式 1：直接打开（开箱即用，推荐）
